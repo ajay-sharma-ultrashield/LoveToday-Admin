@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import './styles/variables.css';
+@import './styles/global.css';
+@import './styles/header.css';
+@import './styles/responsive.css';
+@import './styles/brand.css';
+@import './styles/dashboard-charts.css';
+@import './styles/user-management.css';
+@import './styles/admin-profile.css';
+@import './styles/mobile.css';
+@import './styles/focus-overrides.css';

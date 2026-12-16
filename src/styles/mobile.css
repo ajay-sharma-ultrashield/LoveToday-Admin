@@ -1,0 +1,348 @@
+html,
+body,
+#root {
+  min-width: 320px;
+  width: 100%;
+}
+.admin-layout,
+.main-column,
+.page-content,
+.dashboard-page {
+  min-width: 0;
+}
+.table-scroll {
+  max-width: 100%;
+}
+
+@media (max-width: 767px) {
+  html,
+  body,
+  #root {
+    overflow-x: clip;
+  }
+
+  main {
+    box-sizing: border-box;
+    max-width: 100vw;
+  }
+
+  main > *,
+  main > * > * {
+    min-width: 0;
+  }
+
+  .table-scroll,
+  .overflow-x-auto {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .user-management-table,
+  .user-profile-activity-table,
+  .notifications-list-table {
+    max-width: none;
+  }
+
+  .user-profile-activity-table,
+  .user-reports-table,
+  .interest-management-table,
+  .subscription-table,
+  .notifications-list-table {
+    width: 100%;
+    min-width: 0;
+    table-layout: fixed;
+  }
+
+  .user-profile-activity-table th,
+  .user-profile-activity-table td,
+  .user-reports-table th,
+  .user-reports-table td,
+  .interest-management-table th,
+  .interest-management-table td,
+  .subscription-table th,
+  .subscription-table td,
+  .notifications-list-table th,
+  .notifications-list-table td {
+    overflow-wrap: anywhere;
+    padding-inline: 5px;
+  }
+
+  [role="dialog"] {
+    max-height: calc(100dvh - 24px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .pagination {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .pagination > div {
+    flex-wrap: wrap;
+  }
+
+  main [aria-label$="pages"] {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .page-content {
+    padding: 22px 20px 34px;
+  }
+  .analytics-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dashboard-lower-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .registration-panel,
+  .distribution-panel {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .sidebar {
+    width: 220px;
+  }
+  .main-column {
+    margin-left: 220px;
+  }
+  .sidebar-collapsed .sidebar {
+    width: 78px;
+  }
+  .sidebar-collapsed .main-column {
+    margin-left: 78px;
+  }
+  .page-content {
+    padding: 18px 14px 28px;
+  }
+  .topbar {
+    min-width: 0;
+  }
+  .topbar-title {
+    max-width: 45vw;
+    overflow: hidden;
+    font-size: 21px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .topbar-actions {
+    min-width: 0;
+  }
+  .analytics-grid,
+  .dashboard-lower-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .user-summary-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .user-summary-grid > article {
+    min-height: 90px;
+    padding: 12px;
+  }
+  .user-summary-grid span {
+    font-size: 11px;
+  }
+  .user-summary-grid strong {
+    font-size: 23px;
+  }
+  .user-filter-toolbar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .user-filter-toolbar > label {
+    min-width: 0;
+  }
+  .user-filter-toolbar select {
+    min-width: 0;
+  }
+  .verified-users-panel h2 {
+    font-size: 18px;
+  }
+  main:has(> section[aria-label="Love Today illustration"]) {
+    height: auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow-y: auto;
+    grid-template-rows: auto 1fr;
+    align-content: center;
+  }
+}
+
+@media (max-width: 767px) {
+  .sidebar-svg-icon {
+    width: 12px;
+    height: 12px;
+  }
+}
+
+@media (max-width: 520px) {
+  main {
+    padding-right: 10px !important;
+    padding-left: 10px !important;
+  }
+
+  .user-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .user-summary-grid > article {
+    min-height: 72px;
+  }
+
+  .pagination {
+    padding-right: 4px;
+    padding-left: 4px;
+  }
+
+  .topbar {
+    height: 64px;
+    padding-inline: 10px;
+  }
+  .topbar-title {
+    max-width: 42vw;
+    font-size: 18px;
+  }
+  .topbar-actions {
+    gap: 3px;
+  }
+  .location-select {
+    width: min(32vw, 130px);
+    height: 36px;
+    gap: 5px;
+    padding-inline: 7px;
+  }
+  .location-select svg {
+    width: 16px;
+    height: 16px;
+  }
+  .location-select > span {
+    overflow: hidden;
+    font-size: 11px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .location-select .location-chevron {
+    width: 12px;
+    height: 12px;
+  }
+  .header-notification {
+    width: 30px;
+    height: 36px;
+  }
+  .header-notification svg {
+    width: 20px;
+    height: 20px;
+  }
+  .profile-button {
+    gap: 0;
+    padding: 0;
+  }
+  .profile-button > span:nth-child(2) {
+    display: none;
+  }
+  .profile-button .avatar {
+    width: 30px;
+    height: 30px;
+  }
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .metric-box {
+    min-height: 78px;
+    padding: 9px;
+    gap: 9px;
+  }
+  .metric-box > span {
+    max-width: calc(100% - 25px);
+    font-size: 10px;
+  }
+  .metric-icon {
+    top: 9px;
+    right: 10px;
+    width: 27px;
+    height: 27px;
+  }
+  .metric-icon svg {
+    width: 17px;
+    height: 17px;
+  }
+  .metric-box > strong {
+    font-size: 16px;
+  }
+  .dashboard-toolbar {
+    gap: 8px;
+  }
+  .dashboard-period {
+    min-width: 138px;
+  }
+  .dashboard-export {
+    height: 40px;
+    padding-inline: 10px;
+    font-size: 11px;
+  }
+  .user-summary-grid {
+    gap: 6px;
+  }
+  .user-summary-grid > article {
+    min-height: 78px;
+    padding: 9px;
+    gap: 8px;
+  }
+  .user-summary-grid span {
+    font-size: 10px;
+  }
+  .user-summary-grid strong {
+    font-size: 20px;
+  }
+  .user-filter-toolbar {
+    grid-template-columns: 1fr;
+  }
+  .user-filter-toolbar > label,
+  .users-export {
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .registration-panel,
+  .distribution-panel,
+  .subscription-panel,
+  .rejected-panel {
+    padding: 15px;
+  }
+  .registration-legend {
+    gap: 8px 12px;
+  }
+  .registration-legend > span {
+    font-size: 10px;
+  }
+  .registration-plot {
+    height: 190px;
+  }
+  .metric-icon {
+    top: 9px;
+    right: 10px;
+    width: 27px;
+    height: 27px;
+  }
+  .metric-icon svg {
+    width: 17px;
+    height: 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

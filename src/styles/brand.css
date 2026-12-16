@@ -1,0 +1,155 @@
+.sidebar {
+  width: 260px;
+  padding: 20px 12px 16px;
+}
+.main-column {
+  margin-left: 260px;
+}
+.sidebar-brand {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 56px;
+  align-items: center;
+  gap: 0;
+  padding: 0 5px 16px;
+}
+.sidebar-brand-link {
+  display: block;
+  width: calc(100% + 12px);
+  margin-left: -6px;
+}
+.sidebar-brand-image {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  object-fit: contain;
+}
+.sidebar-brand-mark {
+  display: none;
+}
+.sidebar-toggle {
+  position: absolute;
+  top: 0;
+  right: 14px;
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff8a24 0%, #f36d13 100%);
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 25px;
+  line-height: 1;
+  letter-spacing: -5px;
+  cursor: pointer;
+}
+.sidebar nav {
+  gap: 3px;
+}
+.nav-link {
+  min-height: 44px;
+  padding-inline: 12px;
+  border-radius: 10px;
+  color: #343139;
+  font-size: 12px;
+}
+.nav-link.active {
+  background: #fff0e5;
+  color: #f36d13;
+}
+.nav-icon {
+  width: 20px;
+  font-size: 16px;
+}
+.sidebar-svg-icon {
+  display: block;
+  width: 18px;
+  height: 18px;
+}
+.sidebar-bottom {
+  margin-top: auto;
+  padding-bottom: 5px;
+}
+.logout-link {
+  margin-top: 8px;
+}
+.sidebar,
+.main-column {
+  transition:
+    width 0.2s ease,
+    margin-left 0.2s ease;
+}
+
+.sidebar-collapsed .sidebar {
+  width: 78px;
+  padding-inline: 10px;
+}
+.sidebar-collapsed .main-column {
+  margin-left: 78px;
+}
+.sidebar-collapsed .sidebar-brand {
+  justify-content: center;
+  padding-inline: 0;
+}
+.sidebar-collapsed .sidebar-brand-link {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+}
+.sidebar-collapsed .sidebar-brand-image {
+  display: none;
+}
+.sidebar-collapsed .sidebar-brand-mark {
+  display: block;
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+}
+.sidebar-collapsed .sidebar-toggle {
+  top: 3px;
+  right: -5px;
+  width: 27px;
+  height: 27px;
+  font-size: 21px;
+}
+.sidebar-collapsed .sidebar nav {
+  gap: 5px;
+}
+.sidebar-collapsed .sidebar .nav-link {
+  justify-content: center;
+  gap: 0;
+  padding-inline: 0;
+  font-size: 0;
+}
+.sidebar-collapsed .sidebar .nav-icon {
+  width: auto;
+}
+.sidebar-collapsed .sidebar .nav-count {
+  position: absolute;
+  top: 1px;
+  right: 5px;
+  min-width: 15px;
+  height: 15px;
+  padding: 0;
+  font-size: 9px;
+  line-height: 15px;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .sidebar {
+    width: 220px;
+  }
+  .main-column {
+    margin-left: 220px;
+  }
+  .sidebar-brand-image {
+    max-width: 190px;
+  }
+}
